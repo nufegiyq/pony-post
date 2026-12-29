@@ -1,0 +1,20 @@
+name: PonyPost
+version: 0.3.0
+main: ponypost.PonyPostPlugin
+api-version: '26.3'
+softdepend: [Geyser-Spigot]
+description: Toffee the pony and Thistle the donkey carry parcels between players
+commands:
+  ponies:
+    description: Bring Toffee and Thistle
+    usage: /ponies [come | stay | walk | remove | pack]
+    permission: ponypost.admin
+  post:
+    description: Call Toffee the pony and Thistle the donkey to send a parcel
+    usage: /post
+    permission: ponypost.use
+permissions:
+  ponypost.use:
+    default: true
+  ponypost.admin:
+    default: op

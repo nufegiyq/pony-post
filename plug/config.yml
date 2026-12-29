@@ -1,0 +1,4 @@
+# Where Java players download how Toffee and Thistle look (ponypost-java.zip). Empty: they see a plain horse and donkey.
+# This is the file from the same release as the plugin. If you host your own, it must be exactly the one the plugin was built with. "local" only works for someone playing on the same computer as the server.
+# After changing it, type: ponies pack
+java-pack-url: "https://github.com/nufegiyq/pony-post/releases/download/v0.3.0-beta/ponypost-java.zip"
