@@ -1,0 +1,6 @@
+id: ponypost
+name: PonyPost
+main: ponypost.PonyPostExtension
+api: 2.11.0
+version: 0.3.0
+authors: [nufegiyq]
